@@ -5,6 +5,11 @@ import { getMeals } from '@/lib/meals';
 import { Suspense } from 'react';
 import MealsLoading from './loading-out';
 
+export const metadata = {
+  title: 'All Meals',
+  description: 'Discover and share your favorite meals with our community of food enthusiasts.',
+};
+
 async function Meals() {
   const meals = await getMeals();
   return <MealsGrid meals={meals} />;
